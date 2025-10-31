@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planner Fit - Alimentación & Entrenamiento</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <h1>🌟 Planner Fit</h1>
+    <p>Tu guía personalizada de alimentación y entrenamiento</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>👤 Datos del Usuario</h2>
+      <div class="input-group">
+        <label>Peso (kg)</label>
+        <input type="number" id="peso" placeholder="Ej: 70">
+      </div>
+      <div class="input-group">
+        <label>Estatura (cm)</label>
+        <input type="number" id="estatura" placeholder="Ej: 175">
+      </div>
+      <div class="input-group">
+        <label>Edad</label>
+        <input type="number" id="edad" placeholder="Ej: 25">
+      </div>
+      <div class="input-group">
+        <label>Condición médica</label>
+        <select id="condicion">
+          <option value="ninguna">Ninguna</option>
+          <option value="diabetes">Diabetes</option>
+          <option value="hipertension">Hipertensión</option>
+          <option value="anemia">Anemia</option>
+          <option value="obesidad">Obesidad</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🏋️ Entrenamiento</h2>
+      <div class="input-group">
+        <label>Distribución semanal</label>
+        <select id="rutina">
+          <option value="pushpulllegs">Push / Pull / Legs</option>
+          <option value="fullbody">Full Body (3 días)</option>
+          <option value="bro">Pecho - Brazo - Espalda</option>
+          <option value="piernas">Piernas 3x semana</option>
+        </select>
+      </div>
+      <div class="input-group">
+        <label>Días por semana</label>
+        <select id="dias">
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+        </select>
+      </div>
+      <div class="input-group">
+        <label>Intensidad</label>
+        <select id="intensidad">
+          <option value="tranqui">Tranqui</option>
+          <option value="media">Media</option>
+          <option value="fuerte">Fuerte (al fallo)</option>
+        </select>
+      </div>
+    </section>
+
+    <button id="btnGenerar" class="btn">💪 Generar mi plan</button>
+
+    <section id="resultado" class="resultado"></section>
+
+    <!-- Nuevo apartado de menús -->
+    <section id="menus" class="card" style="display:none;">
+      <h2>🍽️ Menús recomendados</h2>
+      <div id="menu-content"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Planner Fit | Diseñado con ❤️ por Fernandez Valentina y Felipe Gomez</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
